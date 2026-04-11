@@ -6,6 +6,8 @@ from routes.scan import router as scan_router
 from routes.history import router as history_router
 from routes.admin import router as admin_router
 
+import utils.transport
+import utils.session
 app = FastAPI(title="SecureScan API")
 
 app.add_middleware(
