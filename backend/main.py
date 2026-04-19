@@ -10,6 +10,8 @@ from routes.payments import router as payments_router  # Add this
 from config import APP_URL
 from urllib.parse import urlparse
 
+import utils.transport
+import utils.session
 # Configure logging
 logging.basicConfig(
     level=logging.INFO,
